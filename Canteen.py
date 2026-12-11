@@ -5,7 +5,7 @@ import mysql.connector
 mydb = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="abelrobin1234",
+    password="",
     database="canteen_db"
 )
 
